@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MIXRA DIGITAL — Growth Marketing Agency</title>
 <link rel="icon" type="image/png" href="logo.png">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
@@ -46,14 +46,14 @@ header{
   display:flex;
   justify-content:space-between;
   align-items:center;
-  padding:20px 60px;
+  padding:18px 60px;
   position:fixed;
   width:100%;
   transition:0.3s;
   z-index:1000;
 }
 header.scrolled{
-  background:rgba(15,15,26,0.9);
+  background:rgba(15,15,26,0.92);
   backdrop-filter:blur(10px);
   padding:14px 60px;
   border-bottom:1px solid rgba(255,255,255,0.06);
@@ -84,18 +84,18 @@ header.scrolled{
 /* Hero */
 .hero{
   text-align:center;
-  padding:150px 20px 70px;
+  padding:145px 20px 50px;
   max-width:900px;
   margin:auto;
 }
 .hero h1{
   font-size:48px;
   line-height:1.2;
-  margin-bottom:18px;
+  margin-bottom:16px;
 }
 .hero p{
   max-width:650px;
-  margin:0 auto 30px;
+  margin:0 auto 28px;
   opacity:0.85;
   font-size:16px;
 }
@@ -112,14 +112,43 @@ header.scrolled{
 }
 .hero-cta:hover{transform:translateY(-3px)}
 
+/* Stats Strip */
+.stats-strip{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  max-width:900px;
+  margin:35px auto 0;
+  padding:0 20px;
+}
+.stat-box{
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);
+  padding:20px 15px;
+  border-radius:16px;
+  text-align:center;
+}
+.stat-box h3{
+  font-size:26px;
+  font-weight:800;
+  background:linear-gradient(135deg,#ff4d2a,#ffb800);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+.stat-box p{
+  font-size:13px;
+  opacity:0.75;
+  margin-top:4px;
+}
+
 /* Section */
 .section{
-  padding:55px 20px;
+  padding:50px 20px;
   max-width:1150px;
   margin:auto;
   text-align:center;
   opacity:0;
-  transform:translateY(40px);
+  transform:translateY(35px);
   transition:0.8s ease;
 }
 .section.show{
@@ -128,20 +157,26 @@ header.scrolled{
 }
 .section h2{
   font-size:32px;
-  margin-bottom:12px;
+  margin-bottom:10px;
+}
+.section-sub{
+  opacity:0.75;
+  font-size:14.5px;
+  max-width:650px;
+  margin:0 auto;
 }
 
 .grid{
   display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
   gap:22px;
-  margin-top:35px;
+  margin-top:32px;
 }
 
 .card{
   background:rgba(255,255,255,0.05);
   border:1px solid rgba(255,255,255,0.07);
-  padding:28px 24px;
+  padding:26px 22px;
   border-radius:18px;
   transition:0.3s;
 }
@@ -160,18 +195,113 @@ header.scrolled{
   line-height:1.5;
 }
 
+/* Case Study / Portfolio Cards */
+.case-card{
+  background:linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,106,0,0.04));
+  border:1px solid rgba(255,255,255,0.09);
+  padding:24px 20px;
+  border-radius:18px;
+  text-align:left;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:0.3s;
+}
+.case-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(255,184,0,0.45);
+}
+.rating-badge{
+  display:inline-block;
+  background:rgba(255,184,0,0.15);
+  color:#ffb800;
+  font-weight:700;
+  font-size:13px;
+  padding:5px 12px;
+  border-radius:20px;
+  margin-bottom:12px;
+  width:fit-content;
+}
+.case-card h3{
+  font-size:18px;
+  margin-bottom:6px;
+}
+.case-card p{
+  font-size:13px;
+  opacity:0.75;
+  margin-bottom:16px;
+  line-height:1.5;
+}
+.store-link{
+  color:#ff7b39;
+  font-size:13px;
+  font-weight:600;
+  text-decoration:none;
+}
+.store-link:hover{text-decoration:underline}
+
+/* Pricing Cards */
+.price-card{
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  padding:30px 24px;
+  border-radius:20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  transition:0.3s;
+}
+.price-card.featured{
+  background:linear-gradient(145deg, rgba(255,42,42,0.12), rgba(255,106,0,0.08));
+  border-color:rgba(255,106,0,0.5);
+}
+.price-tag{
+  font-size:30px;
+  font-weight:800;
+  margin:12px 0;
+  color:#ffb800;
+}
+.price-tag span{
+  font-size:13px;
+  font-weight:400;
+  color:#ccc;
+}
+.price-list{
+  list-style:none;
+  text-align:left;
+  margin:14px 0 22px;
+  font-size:13.5px;
+  opacity:0.85;
+}
+.price-list li{
+  margin-bottom:8px;
+}
+.book-btn{
+  display:block;
+  padding:11px 18px;
+  background:linear-gradient(135deg,#ff2a2a,#ff6a00);
+  color:#fff;
+  text-decoration:none;
+  border-radius:25px;
+  font-size:14px;
+  font-weight:600;
+  text-align:center;
+  transition:0.3s;
+}
+.book-btn:hover{transform:scale(1.03)}
+
 /* Separator */
 .separator{
   height:1.5px;
   background:linear-gradient(to right,transparent,#ff4d2a,transparent);
-  margin:35px auto;
+  margin:30px auto;
   width:60%;
   opacity:0.45;
 }
 
 /* CTA */
 .cta{
-  padding:50px 25px;
+  padding:48px 25px;
   background:linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,42,42,0.06));
   border:1px solid rgba(255,255,255,0.08);
   border-radius:24px;
@@ -230,22 +360,27 @@ footer{
     font-size:13px;
   }
   .hero{
-    padding:125px 18px 50px;
+    padding:120px 18px 35px;
   }
   .hero h1{
-    font-size:32px;
+    font-size:31px;
   }
   .hero p{
     font-size:14.5px;
   }
+  .stats-strip{
+    grid-template-columns:1fr;
+    gap:12px;
+    margin-top:25px;
+  }
   .section{
-    padding:40px 18px;
+    padding:38px 18px;
   }
   .section h2{
     font-size:25px;
   }
   .separator{
-    margin:25px auto;
+    margin:22px auto;
   }
 }
 </style>
@@ -264,18 +399,68 @@ footer{
 <section class="hero">
   <h1>Premium Growth Marketing Agency 🚀</h1>
   <p>We help apps &amp; local businesses dominate online with performance-driven strategies and measurable results.</p>
-  <a class="hero-cta" href="https://wa.me/919525795915?text=Hi%20Mixra%20Digital%20Team." target="_blank">
-    Contact Us
+  <a class="hero-cta" href="https://wa.me/919525795915?text=Hi%20Mixra%20Digital%2C%20I%20want%20a%20free%20growth%20audit%20for%20my%20business." target="_blank">
+    Get Free Growth Audit
   </a>
+
+  <div class="stats-strip">
+    <div class="stat-box">
+      <h3>4.5★+</h3>
+      <p>Avg. App Rating Maintained</p>
+    </div>
+    <div class="stat-box">
+      <h3>100+</h3>
+      <p>Campaigns Delivered</p>
+    </div>
+    <div class="stat-box">
+      <h3>24 Hrs</h3>
+      <p>Fast Campaign Launch</p>
+    </div>
+  </div>
 </section>
 
 <div class="separator"></div>
 
 <section class="section">
-  <h2>Helping Startups &amp; Local Businesses Grow</h2>
-  <p style="margin-top:14px;opacity:0.8;max-width:700px;margin-left:auto;margin-right:auto;">
-    We work with app developers, creators, and local businesses to improve visibility, engagement, and conversions through smart digital growth campaigns.
-  </p>
+  <h2>Proven App Growth Track Record 🏆</h2>
+  <p class="section-sub">Trusted to maintain high Play Store ratings, organic retention, and reputation across leading Indian apps.</p>
+  <div class="grid">
+    <div class="case-card">
+      <div>
+        <span class="rating-badge">⭐ 4.6 Maintained (3 Months)</span>
+        <h3>PowerUp Money</h3>
+        <p>Sustained 4.6★ Play Store rating stability and positive user sentiment over a 3-month growth cycle.</p>
+      </div>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=money.powerup.uni.invest.app" target="_blank">Verify on Play Store ↗</a>
+    </div>
+
+    <div class="case-card">
+      <div>
+        <span class="rating-badge">⭐ 4.5 Maintained</span>
+        <h3>Tata Capital Moneyfy</h3>
+        <p>Reputation management and high-trust Play Store rating stability at 4.5★ for fintech users.</p>
+      </div>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.tatacapital.moneyfy" target="_blank">Verify on Play Store ↗</a>
+    </div>
+
+    <div class="case-card">
+      <div>
+        <span class="rating-badge">⭐ 4.3 Maintained</span>
+        <h3>Stanza Living</h3>
+        <p>Consistent app store rating retention and organic user engagement optimization at 4.3★.</p>
+      </div>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.stanzaliving.app" target="_blank">Verify on Play Store ↗</a>
+    </div>
+
+    <div class="case-card">
+      <div>
+        <span class="rating-badge">⭐ 4.2 Maintained</span>
+        <h3>Teji Mandi</h3>
+        <p>App store visibility, authentic feedback flow, and steady 4.2★ rating maintenance.</p>
+      </div>
+      <a class="store-link" href="https://play.google.com/store/apps/details?id=com.tejimandi.android" target="_blank">Verify on Play Store ↗</a>
+    </div>
+  </div>
 </section>
 
 <div class="separator"></div>
@@ -285,7 +470,7 @@ footer{
   <div class="grid">
     <div class="card">
       <h3>📲 App Promotion</h3>
-      <p>Play Store ASO, organic installs, and genuine user ratings to scale your app faster.</p>
+      <p>Play Store ASO, organic installs, and genuine rating stability to scale your app faster.</p>
     </div>
     <div class="card">
       <h3>📍 GMB Boost</h3>
@@ -313,23 +498,69 @@ footer{
 <div class="separator"></div>
 
 <section class="section">
-  <h2>Why Choose Us</h2>
+  <h2>Starter Growth Packages</h2>
+  <p class="section-sub">Ultra-affordable trial plans to test our quality. Custom &amp; bulk packages also available.</p>
+  <div class="grid">
+    <div class="price-card featured">
+      <div>
+        <h3>App Growth Starter 📲</h3>
+        <div class="price-tag">₹10 <span>/ onwards</span></div>
+        <ul class="price-list">
+          <li>✔ Play Store Installs &amp; Genuine Ratings</li>
+          <li>✔ Rating Stability (4.3★–4.6★ Target)</li>
+          <li>✔ Fast 24-Hour Delivery</li>
+          <li>✔ Bulk &amp; Monthly Plans Available</li>
+        </ul>
+      </div>
+      <a class="book-btn" href="https://wa.me/919525795915?text=Hi%20Mixra%20Digital%2C%20I%20want%20to%20start%20with%20your%20App%20Growth%20service%20(starting%20%E2%82%B910)." target="_blank">Start @ ₹10 on WhatsApp</a>
+    </div>
+
+    <div class="price-card featured">
+      <div>
+        <h3>GMB Local Boost 📍</h3>
+        <div class="price-tag">₹50 <span>/ onwards</span></div>
+        <ul class="price-list">
+          <li>✔ Genuine Google Maps Reviews &amp; Trust</li>
+          <li>✔ Local Top-3 Ranking Boost</li>
+          <li>✔ Complete GMB Profile Optimization</li>
+          <li>✔ Custom Bulk Packages Available</li>
+        </ul>
+      </div>
+      <a class="book-btn" href="https://wa.me/919525795915?text=Hi%20Mixra%20Digital%2C%20I%20want%20to%20start%20with%20your%20GMB%20service%20(starting%20%E2%82%B950)." target="_blank">Start @ ₹50 on WhatsApp</a>
+    </div>
+
+    <div class="price-card">
+      <div>
+        <h3>Social Media Boost 📱</h3>
+        <div class="price-tag">₹49 <span>/ onwards</span></div>
+        <ul class="price-list">
+          <li>✔ Instagram Views, Likes &amp; Reach</li>
+          <li>✔ High-Retention Engagement</li>
+          <li>✔ Instant Campaign Start</li>
+          <li>✔ 24/7 WhatsApp Support</li>
+        </ul>
+      </div>
+      <a class="book-btn" href="https://wa.me/919525795915?text=Hi%20Mixra%20Digital%2C%20I%20am%20interested%20in%20your%20Social%20Media%20Boost%20package." target="_blank">Book on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<div class="separator"></div>
+
+<section class="section">
+  <h2>How It Works</h2>
   <div class="grid">
     <div class="card">
-      <h3>⚡ Fast Delivery</h3>
-      <p>Quick campaign launch within 24 hours with zero unnecessary delays.</p>
+      <h3>1️⃣ Share Your Link</h3>
+      <p>Send us your Play Store app, Google Maps listing, or Instagram page on WhatsApp.</p>
     </div>
     <div class="card">
-      <h3>📊 Transparent Reporting</h3>
-      <p>Clear before-and-after metrics so you see every bit of growth.</p>
+      <h3>2️⃣ Free Growth Audit</h3>
+      <p>We analyze your current ranking/ratings and share a custom action plan within 2 hours.</p>
     </div>
     <div class="card">
-      <h3>🎯 Performance Focused</h3>
-      <p>Strategies built for real visibility, leads, and conversions—not vanity metrics.</p>
-    </div>
-    <div class="card">
-      <h3>🤝 Long-Term Support</h3>
-      <p>Dedicated WhatsApp support to scale your brand month after month.</p>
+      <h3>3️⃣ Launch &amp; Scale</h3>
+      <p>Campaign goes live within 24 hours with transparent tracking and steady growth.</p>
     </div>
   </div>
 </section>
